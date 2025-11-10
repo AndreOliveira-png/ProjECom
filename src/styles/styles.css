@@ -1,0 +1,68 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;900&display=swap");
+
+@media only screen and (min-width: 360px) {
+  :root {
+    --sideBar-width: 40vw;
+    --font-size: 3vw;
+  }
+}
+
+@media only screen and (min-width: 568px) {
+  :root {
+    --sideBar-width: 20vw;
+    --font-size: 1vw;
+  }
+}
+
+@media only screen and (min-width: 666px) {
+  :root {
+    --sideBar-width: 20vw;
+    --font-size: 1vw;
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  :root {
+    --sideBar-width: 20vw;
+    --font-size: 1vw;
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  :root {
+    --sideBar-width: 20vw;
+    --font-size: 1vw;
+  }
+}
+
+@media only screen and (min-width: 1300px) {
+  :root {
+    --sideBar-width: 20vw;
+    --font-size: 1vw;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+/* ESSENCIAL: garantir que html e body ocupem 100% */
+html,
+body {
+  height: 100%;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: aliceblue;
+
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+
+  overflow: hidden;
+
+  width: auto;
+  height: auto;
+}

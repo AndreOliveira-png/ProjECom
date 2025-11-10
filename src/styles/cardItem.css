@@ -1,0 +1,158 @@
+@import "./styles.css";
+
+@media only screen and (min-width: 360px) {
+  :root {
+    --card-width: 30vw;
+    --max-height: 20vh;
+    --image-height: 7vh;
+    --primary-color: #ff731d;
+    --secondary-color: #5f9df7;
+    --dest-color: #1746a2;
+    --background-color: #ffffff;
+    --image-width: 12vw;
+    --column-count: repeat(2, 1fr);
+  }
+}
+
+@media only screen and (min-width: 568px) {
+  :root {
+    --card-width: 12vw;
+    --max-height: 40vh;
+    --image-height: 20vh;
+    --primary-color: #ff731d;
+    --secondary-color: #5f9df7;
+    --dest-color: #1746a2;
+    --background-color: #ffffff;
+    --image-width: 12vw;
+    --column-count: repeat(5, 1fr);
+  }
+}
+
+@media only screen and (min-width: 666px) {
+  :root {
+    --card-width: 12vw;
+    --max-height: 40vh;
+    --image-height: 20vh;
+    --primary-color: #ff731d;
+    --secondary-color: #5f9df7;
+    --dest-color: #1746a2;
+    --background-color: #ffffff;
+    --image-width: 12vw;
+    --column-count: repeat(5, 1fr);
+  }
+}
+
+@media only screen and (min-width: 768px) {
+  :root {
+    --card-width: 12vw;
+    --max-height: 40vh;
+    --image-height: 20vh;
+    --primary-color: #ff731d;
+    --secondary-color: #5f9df7;
+    --dest-color: #1746a2;
+    --background-color: #ffffff;
+    --image-width: 12vw;
+    --column-count: repeat(5, 1fr);
+  }
+}
+
+@media only screen and (min-width: 1024px) {
+  :root {
+    --card-width: 12vw;
+    --max-height: 40vh;
+    --image-height: 20vh;
+    --primary-color: #ff731d;
+    --secondary-color: #5f9df7;
+    --dest-color: #1746a2;
+    --background-color: #ffffff;
+    --image-width: 12vw;
+    --column-count: repeat(5, 1fr);
+  }
+}
+
+@media only screen and (min-width: 1300px) {
+  :root {
+    --card-width: 12vw;
+    --max-height: 40vh;
+    --image-height: 20vh;
+    --primary-color: #ff731d;
+    --secondary-color: #5f9df7;
+    --dest-color: #1746a2;
+    --background-color: #ffffff;
+    --image-width: 12vw;
+    --column-count: repeat(5, 1fr);
+  }
+}
+
+/*color pallet from https://colorhunt.co/palette/ff731dfff7e95f9df71746a2 */
+.cardsContainer {
+  display: grid;
+  grid-template-columns: var(--column-count);
+  grid-column-gap: 1vw;
+  row-gap: 2vh;
+
+  position: absolute;
+  margin-left: calc(var(--sideBar-width) + 2vw);
+}
+.container-item {
+  padding: 10px;
+  margin-top: 2%;
+
+  width: var(--card-width);
+  height: auto;
+  max-height: var(--max-height);
+  border: 0px;
+
+  border-radius: 3px;
+
+  text-align: left;
+
+  background-color: var(--background-color);
+}
+.container-item:hover {
+  box-shadow: 0px 1px 7px 0px;
+  transition: box-shadow 0.2s;
+}
+.imageContainer {
+  width: 100%;
+  height: var(--image-height);
+}
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  height: var(--image-height);
+  width: var(--image-width);
+}
+p {
+  font-size: var(--font-size);
+  font-weight: 100;
+
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  display: inline-block;
+
+  width: 100%;
+  padding: 0px;
+  margin: 0px;
+}
+.itemName {
+  text-align: center;
+  font-weight: 500;
+}
+.itemValue {
+  font-weight: 900;
+  font-size: calc(var(--font-size) + 0.3vw);
+  color: var(--primary-color);
+}
+.buttonItem {
+  background: var(--dest-color);
+  font-weight: 900;
+  font-size: var(--font-size);
+}
+.itemName,
+.itemValue,
+.buttonItem {
+  margin-top: 10%;
+}

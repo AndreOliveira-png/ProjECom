@@ -1,0 +1,42 @@
+@import "./styles.css";
+
+:root {
+  --font-size-input: 10vh;
+}
+
+.sideBarContainer {
+  width: var(--sideBar-width);
+  height: 100vh;
+  border: 0px;
+  position: fixed;
+
+  box-shadow: 1px 0px 5px -1px;
+
+  font-size: var(--font-size);
+}
+/* styles/sidebar.css */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  cursor: pointer;
+  padding: 8px;
+}
+
+.sidebar li.active {
+  font-weight: bold;
+  background-color: #ddd;
+}
+.MuiBox-root {
+  width: 100% !important;
+}
+.slider {
+  width: 15vw !important;
+  margin-left: 2.5vw;
+}
+.textField {
+  width: 15vw;
+  margin-left: 2.5vw;
+}
